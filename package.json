@@ -1,0 +1,37 @@
+{
+  "name": "bech32cashaddr",
+  "version": "0.0.0",
+  "description": "Bech32 CashAddr encoding",
+  "author": "Coin Wallet <support@coin.space> (https://coin.space/)",
+  "license": "MIT",
+  "main": "index.js",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "scripts": {
+    "lint": "eslint --report-unused-disable-directives .",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoinSpace/bech32cashaddr.git"
+  },
+  "keywords": [
+    "bitcoin",
+    "bitcoincash",
+    "cash",
+    "cashaddr",
+    "bch",
+    "kaspa",
+    "ecash",
+    "nexa"
+  ],
+  "dependencies": {
+    "@scure/base": "^1.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.0.0",
+    "eslint-config-coinspace": "^3.0.0"
+  }
+}
