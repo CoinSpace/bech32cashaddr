@@ -1,6 +1,6 @@
 {
   "name": "bech32cashaddr",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Bech32 CashAddr encoding",
   "author": "Coin Wallet <support@coin.space> (https://coin.space/)",
   "license": "MIT",
